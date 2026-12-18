@@ -1,0 +1,5 @@
+Suggested GitHub "About" description (paste into the repo's gear icon next to About):
+
+Research demo: tests whether comparing each heartbeat with a person's own baseline helps flag abnormal beats on unseen MIT-BIH patients. Not a diagnostic tool.
+
+Suggested topics: ecg, arrhythmia, mit-bih, machine-learning, streamlit, research-demo
