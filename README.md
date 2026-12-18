@@ -98,6 +98,3 @@ To rebuild the model, run `rhythmcheck_personal_baseline_v2.ipynb` in Google Col
 
 The data is not included in this repository. [Download it from PhysioNet](https://physionet.org/content/mitdb/1.0.0/).
 
-## AI assistance
-
-AI tools (Claude and Gemini) helped write code, analyse results and draft this README. I [describe what you did yourself: chose the question, the patient split and the baseline design, checked the results] and can explain every line.
